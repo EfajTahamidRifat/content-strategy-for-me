@@ -36,7 +36,7 @@ What they fear: overpaying, getting ghosted by a developer, tech they can't cont
 - Business automations (lead follow-up, booking, reminders, reporting)
 - SaaS MVPs
 - Android apps
-- Partnership builds: good SaaS ideas built at 50% off for 10% equity
+- Partnership builds: good SaaS ideas built at 50% off for 10% equity. The founder still covers the development cost; Rifat gives up his profit, not his costs
 
 Not sold: simple websites, WordPress fixes, cheap one-off tasks. Never write content that attracts those clients.
 
