@@ -46,7 +46,7 @@ Edit `skills/humanized-content-engine/references/brand-profile.md` with your nam
 ### Claude.ai (web, desktop, mobile)
 
 1. Download this repo as a ZIP, or zip just the `skills/humanized-content-engine` folder.
-2. In Claude, go to **Settings → Capabilities → Skills** and upload the zip (if your plan/organization allows skills).
+2. Upload the zip as a skill from Claude's settings (if your plan/organization allows custom skills).
 3. Ask: *"Write a LinkedIn post about the lead bot I shipped this week."*
 
 No skills option? Create a **Project** and paste `prompts/UNIVERSAL_PROMPT.md` into the project instructions.
