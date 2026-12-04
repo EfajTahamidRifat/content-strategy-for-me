@@ -52,8 +52,9 @@ Be honest with it: only push a build when the numbers show it pays back (time sa
 
 Use these as build-in-public material. Never invent results for them; ask for numbers.
 
+> **Not his projects:** LeadFlow (LeadFlow Core / LeadFlow AI) belongs to his younger brother. Never present LeadFlow as Rifat's work. Mention it only as his brother's project if the user asks.
+
 - **Neptuv:** trust scores for AI agents on ERC-8004 (neptuv.xyz)
-- **LeadFlow Core:** instant lead follow-up for small US HVAC / home-service businesses
 - **ServiceLoop BD:** customer, job and warranty tracking for AC/fridge repair workshops
 - **RaceSnap AI:** AI that finds race photos (client project)
 - **Fleet keyless app:** Bluetooth phone-as-key unlock with route and low-bridge alerts (client project)

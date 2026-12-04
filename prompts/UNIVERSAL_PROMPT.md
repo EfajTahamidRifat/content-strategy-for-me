@@ -179,8 +179,9 @@ Be honest with it: only push a build when the numbers show it pays back (time sa
 
 Use these as build-in-public material. Never invent results for them; ask for numbers.
 
+> **Not his projects:** LeadFlow (LeadFlow Core / LeadFlow AI) belongs to his younger brother. Never present LeadFlow as Rifat's work. Mention it only as his brother's project if the user asks.
+
 - **Neptuv:** trust scores for AI agents on ERC-8004 (neptuv.xyz)
-- **LeadFlow Core:** instant lead follow-up for small US HVAC / home-service businesses
 - **ServiceLoop BD:** customer, job and warranty tracking for AC/fridge repair workshops
 - **RaceSnap AI:** AI that finds race photos (client project)
 - **Fleet keyless app:** Bluetooth phone-as-key unlock with route and low-bridge alerts (client project)
@@ -643,15 +644,17 @@ Study the shape, not the words. Numbers shown in [brackets] must be filled with 
 
 > Most service businesses are sitting on a software company and don't know it.
 >
-> HVAC owners lose jobs every week for one boring reason.
-> Nobody calls the lead back within an hour.
+> AC repair shops in Bangladesh lose money in a very boring way.
+> They forget who's still under warranty.
 >
-> So I built a small system for it. Web forms, missed calls and ad leads all land in one place. Each one gets a text back in 60 seconds. The owner gets one summary a day.
+> A customer comes back with the same fault. Nobody can find the old job slip. The shop fixes it for free, or argues, and loses the customer.
+>
+> So I built ServiceLoop BD. Every job, warranty and follow-up date in one place. The shop gets a reminder before a warranty ends, and the customer gets a message when their AC is due for service.
 >
 > Here's what most owners miss:
-> every other HVAC company in their city has the same problem.
+> every repair shop in the city has the same problem.
 >
-> The tool that fixes it for you can be branded and sold to them every month.
+> The tool that fixes it for one shop can be sold to all of them every month.
 >
 > Your messy process + your industry knowledge = a product only you can sell.
 >
@@ -663,11 +666,11 @@ Study the shape, not the words. Numbers shown in [brackets] must be filled with 
 
 ### X: single post
 
-> every HVAC owner loses jobs to slow callbacks.
+> repair shops lose customers to one dumb problem: nobody remembers who's under warranty.
 >
-> I built a bot that texts every lead back in 60 seconds.
+> I built a tool that tracks every job and reminds the shop before warranties end.
 >
-> the funny part: the owner could sell that bot to every other HVAC company in town.
+> the funny part: every other shop in town needs the exact same thing.
 >
 > most businesses have a SaaS hiding in their worst process.
 
